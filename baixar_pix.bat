@@ -5,7 +5,7 @@ setlocal
 if exist "%~dp0index.js" (
     set "PROJECT_DIR=%~dp0"
 ) else (
-    set "PROJECT_DIR=C:\Users\joao_prates\.gemini\antigravity\scratch\whatsapp-group-media-downloader"
+    set "PROJECT_DIR=C:\Users\joao_prates\Desktop\05_13-10\whatsapp-group-media-downloader"
 )
 
 if not exist "%PROJECT_DIR%\index.js" (
